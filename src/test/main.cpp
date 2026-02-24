@@ -209,6 +209,7 @@ int main(int argc, char ** argv) {
     TST(api_special_relations);
     TST(arith_rewriter);
     TST(check_assumptions);
+    TST(intblast);
     TST(smt_context);
     TST(theory_dl);
     TST(model_retrieval);

@@ -76,6 +76,7 @@ add_executable(test-z3
   inf_rational.cpp
   "${CMAKE_CURRENT_BINARY_DIR}/install_tactic.cpp"
   interval.cpp
+  intblast.cpp
   karr.cpp
   list.cpp
   main.cpp
